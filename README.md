@@ -1,3 +1,3 @@
 # llama-gate
 
-## Poc by gopal_ethical
+## poc by gopal_ethical
